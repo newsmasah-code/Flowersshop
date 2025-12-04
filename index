@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers Shop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #ffeef4;
+        }
+
+        header {
+            background: #ff8fb1;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .products {
+            width: 85%;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+            color: #d6336c;
+        }
+
+        .card p {
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #ff8fb1;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #ff8fb1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px){
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Flowers Shop</h1>
+        <p>Fresh • Beautiful • Delivered with Love</p>
+    </header>
+
+    <section class="products">
+        <div class="card">
+            <img src="https://i.imgur.com/6QK2Q9w.jpeg" alt="Roses">
+            <h3>Pink Roses</h3>
+            <p>Price: 150 EGP</p>
+            <a class="btn" href="#">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://i.imgur.com/cc9dFQm.jpeg" alt="Red Roses">
+            <h3>Red Bouquet</h3>
+            <p>Price: 180 EGP</p>
+            <a class="btn" href="#">Order Now</a>
+        </div>
+
+        <div class="card">
+            <img src="https://i.imgur.com/jWrp0o4.jpeg" alt="White Flowers">
+            <h3>White Flowers</h3>
+            <p>Price: 140 EGP</p>
+            <a class="btn" href="#">Order Now</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Flowers</p>
+    </footer>
+
+</body>
+</html>
